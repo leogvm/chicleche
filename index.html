@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChicleChe - El sabor de la cerveza en un chicle</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:linear-gradient(135deg,#d88c00,#ffb700);
+            color:white;
+            text-align:center;
+            padding:100px 20px;
+        }
+
+        header h1{
+            font-size:4rem;
+            margin-bottom:10px;
+        }
+
+        header p{
+            font-size:1.4rem;
+        }
+
+        nav{
+            background:#222;
+            padding:15px;
+            text-align:center;
+            position:sticky;
+            top:0;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:#ffb700;
+        }
+
+        section{
+            padding:60px 10%;
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:25px;
+            color:#d88c00;
+        }
+
+        .about{
+            text-align:center;
+        }
+
+        .about img{
+            width:300px;
+            border-radius:15px;
+            margin-top:20px;
+        }
+
+        .cards{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            width:300px;
+            padding:25px;
+            border-radius:15px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.15);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+        }
+
+        .card h3{
+            color:#d88c00;
+            margin-bottom:10px;
+        }
+
+        .benefits ul{
+            max-width:700px;
+            margin:auto;
+        }
+
+        .benefits li{
+            margin:12px 0;
+        }
+
+        .gallery{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .gallery img{
+            width:100%;
+            border-radius:15px;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .testimonials{
+            display:flex;
+            flex-wrap:wrap;
+            gap:20px;
+            justify-content:center;
+        }
+
+        .testimonial{
+            background:white;
+            padding:20px;
+            width:320px;
+            border-radius:15px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:20px;
+            background:white;
+            color:#d88c00;
+            padding:12px 25px;
+            border-radius:30px;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .btn:hover{
+            background:#222;
+            color:white;
+        }
+
+        @media(max-width:768px){
+            header h1{
+                font-size:2.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍺 ChicleChe</h1>
+    <p>El sabor de la cerveza en un chicle</p>
+    <a href="#producto" class="btn">Conoce más</a>
+</header>
+
+<nav>
+    <a href="#producto">Producto</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#sabores">Sabores</a>
+    <a href="#galeria">Galería</a>
+    <a href="#opiniones">Opiniones</a>
+</nav>
+
+<section id="producto" class="about">
+    <h2>¿Qué es ChicleChe?</h2>
+    <p>
+        ChicleChe es un innovador chicle con sabor a cerveza que permite
+        disfrutar de su característico sabor sin consumir alcohol.
+        Una experiencia diferente, refrescante y práctica para cualquier momento.
+    </p>
+
+    <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600"
+         alt="Producto">
+</section>
+
+<section id="beneficios" class="benefits">
+    <h2>Beneficios</h2>
+
+    <ul>
+        <li>✅ Sabor auténtico inspirado en la cerveza.</li>
+        <li>✅ Libre de alcohol.</li>
+        <li>✅ Refresca el aliento.</li>
+        <li>✅ Fácil de llevar a cualquier lugar.</li>
+        <li>✅ Ideal para quienes buscan sabores originales.</li>
+    </ul>
+</section>
+
+<section id="sabores">
+    <h2>Nuestras Presentaciones</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🍺 Clásico</h3>
+            <p>
+                Inspirado en una cerveza lager tradicional.
+                Equilibrado y refrescante.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌾 Malta</h3>
+            <p>
+                Con notas dulces y tostadas para quienes buscan
+                un sabor más intenso.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⭐ Premium</h3>
+            <p>
+                Inspirado en cervezas artesanales con un sabor
+                único y sofisticado.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="galeria">
+    <h2>Galería</h2>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1436076863939-06870fe779c2?w=800" alt="">
+        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800" alt="">
+        <img src="https://images.unsplash.com/photo-1567696911980-2c9a6d1f7f95?w=800" alt="">
+    </div>
+</section>
+
+<section id="opiniones">
+    <h2>Opiniones de Clientes</h2>
+
+    <div class="testimonials">
+
+        <div class="testimonial">
+            <p>
+                "Nunca imaginé un chicle con sabor a cerveza.
+                ¡Es sorprendentemente bueno!"
+            </p>
+            <strong>- Carlos</strong>
+        </div>
+
+        <div class="testimonial">
+            <p>
+                "Tiene el sabor que buscaba y además refresca.
+                Muy original."
+            </p>
+            <strong>- Andrea</strong>
+        </div>
+
+        <div class="testimonial">
+            <p>
+                "Perfecto para reuniones con amigos.
+                Definitivamente algo diferente."
+            </p>
+            <strong>- Miguel</strong>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Misión</h2>
+    <p style="text-align:center;">
+        Ofrecer una experiencia innovadora y divertida mediante un
+        producto que combina creatividad, sabor y practicidad.
+    </p>
+
+    <br>
+
+    <h2>Visión</h2>
+    <p style="text-align:center;">
+        Convertirnos en la marca líder de chicles de sabores innovadores
+        en Latinoamérica.
+    </p>
+</section>
+
+<footer>
+    <h3>ChicleChe</h3>
+    <p>Mastica el sabor, vive la experiencia.</p>
+    <p>© 2026 ChicleChe | Proyecto Académico</p>
+</footer>
+
+</body>
+</html>
